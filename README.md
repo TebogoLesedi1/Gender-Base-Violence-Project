@@ -1,5 +1,5 @@
 # Gender-Base-Violence-Project
-# Phakama AI 🤖💬⚖️
+# Phakama AI 
 
 Phakama AI is a web-based platform designed to provide a safe, anonymous space for individuals to communicate, access support through an intelligent chatbot, and connect with pro bono legal assistance.
 
@@ -25,7 +25,7 @@ Phakama AI provides an integrated platform that:
 
 ---
 
-## ✨ Features
+## Features
 
 - 🔒 Anonymous chat system (no personal data required)  
 - 🤖 AI chatbot with sentiment analysis (positive, negative, neutral)  
@@ -46,7 +46,7 @@ Phakama AI provides an integrated platform that:
 
 ---
 
-## 📸 Demo / Screenshots
+## Demo / Screenshots
 
 
 Example:
